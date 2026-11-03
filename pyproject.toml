@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "exif-batcher"
 version = "0.1.0.dev0"
 authors = [
-  { name="Burak Gerengi", email="burakyigitgerengi@gmail.com" },
+  { name = "Burak Gerengi", email = "burakyigitgerengi@gmail.com" },
 ]
 description = "cross-platform image metadata sanitization tool."
 readme = "README.md"

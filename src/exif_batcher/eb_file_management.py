@@ -54,7 +54,7 @@ class EBFileManager:
 
         for file in os.listdir(folder_path):
             if os.path.isfile(file):
-                print(file)
+                print("file:", file)
                 files.append(file)
             else:
                 continue
