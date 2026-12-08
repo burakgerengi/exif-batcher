@@ -12,10 +12,10 @@ class EBJPEGSegmentParser:
         with exiftool.ExifToolHelper() as et:
             for file in files:
                 metadata_as_list = et.get_metadata(file)
-                # print(type(metadata_as_list)) # debug message
-                # print(metadata_as_list) # debug message
+                # print(type(metadata_as_list))  # debug message
+                # print(metadata_as_list)  # debug message
                 metadata_as_dict = metadata_as_list[0]
-                # print(type(metadata_as_dict), metadata_as_dict) # debug message
+                # print(type(metadata_as_dict), metadata_as_dict)  # debug message
                 for k, v in metadata_as_dict.items():
                     print(f"{k}: {v}")
 

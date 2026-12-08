@@ -11,7 +11,7 @@ class EBFileManager:
         add current directory to the config.toml file for batch processing.
 
         Arguments:
-        folder_path: folder path as string, uses the current working directory as default.
+        folder_path: folder path as a string, uses the current working directory as default.
         """
 
         if folder_path == "":
@@ -38,13 +38,13 @@ class EBFileManager:
         extract files from the current working directory.
 
         Arguments:
-        folder_path: folder path as string, uses the current working directory as default.
+        folder_path: folder path as a string, uses the current working directory as default.
         """
 
         if folder_path == "":
             folder_path = os.getcwd()
 
-        print(f"selected folder to get files extracted: {folder_path}")
+        print(f"selected folder for file extraction: {folder_path}")
 
         # get all files in the current working directory
         files = os.listdir(folder_path)
